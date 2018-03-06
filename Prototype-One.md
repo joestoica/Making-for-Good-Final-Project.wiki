@@ -2,4 +2,4 @@
 
 The arduino code can be found [here.](https://github.com/joestoica/Making-for-Good-Final-Project/blob/master/Code/prototype_1_code.ino)
 
-[Here](https://github.com/joestoica/Making-for-Good-Final-Project/blob/master/images/Fritzing%20Prototype%201%20Image.png) is our fritzing diagram. 
+![Here is our fritzing diagram. ](https://github.com/joestoica/Making-for-Good-Final-Project/blob/master/images/Fritzing%20Prototype%201%20Image.png)
